@@ -166,6 +166,11 @@
     .lead-card>img,.lead-card>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.16,1,.3,1)}
     .lead-card:hover>img,.lead-card:hover>video{transform:scale(1.1)}
     .lead-card::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#000000b3,transparent 55%);pointer-events:none}
+    .lead-card--logo{display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#1c523c 0%,#12382a 60%,#0b231a 100%);box-shadow:0 1.5rem 3.5rem rgba(11,35,26,.18)}
+    .lead-card--logo::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3rem),repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3rem);pointer-events:none}
+    .lead-card--logo::after{background:linear-gradient(0deg,rgba(6,20,15,.72),transparent 48%)}
+    .lead-card>img.hero-logo{position:relative;inset:auto;z-index:1;width:min(21rem,66%);height:auto;max-height:62%;object-fit:contain;transform:translateY(-.85rem);filter:drop-shadow(0 .75rem 1.75rem rgba(0,0,0,.25))}
+    .lead-card--logo:hover>img.hero-logo{transform:translateY(-.85rem) scale(1.04)}
     .lead-card-copy{position:absolute;left:1.5rem;right:1.5rem;bottom:1.5rem;z-index:1;display:flex;flex-direction:column}
     .lead-card-copy b{font-size:1.5rem;font-weight:500;letter-spacing:-.03em}
     .lead-card-copy span{font-size:max(13px,.875rem);opacity:.9}
@@ -369,7 +374,7 @@
         </div>
       </div>
       <div class="lead-cards">
-        <div class="lead-card lead-card--wide lead-fade" style="--delay:300ms"><video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="__OFFICE__" aria-hidden="true" tabindex="-1"><source src="__HERO_VIDEO__" type="video/mp4"></video><span class="lead-card-copy"><b class="lead-card-accent">Conheça a Castro</b><span>Contabilidade consultiva</span></span></div>
+        <div class="lead-card lead-card--wide lead-card--logo lead-fade" style="--delay:300ms"><img class="hero-logo" src="__LOGO__" width="1054" height="501" alt="Castro Associados"><span class="lead-card-copy"><b class="lead-card-accent">Conheça a Castro</b><span>Contabilidade consultiva</span></span></div>
       </div>
     </section>
     <!-- SECTION 01B — APRESENTAÇÃO / FAIXAS DE SERVIÇOS -->
@@ -738,7 +743,7 @@
     erpChips.forEach(chip=>chip.addEventListener('click',()=>{const pressed=chip.getAttribute('aria-pressed')==='true';chip.setAttribute('aria-pressed',String(!pressed))}));
     erpCta?.addEventListener('click',()=>{const selected=erpChips.filter(c=>c.getAttribute('aria-pressed')==='true').map(c=>c.dataset.erpFocus);const msg=$('#contact-form')?.elements.mensagem;if(msg&&selected.length&&!msg.value.trim())msg.value=`Interesse em: ${selected.join('; ')}.`});
     $$('[data-hover]').forEach(el=>{const type=el.dataset.hover;const target=type==='photo'?$('img',el):type==='lift'?el:$('svg',el);if(!target)return;const base=target.style.transform;const motion=spring(0,v=>{target.style.transform=type==='photo'?`scale(${1+.03*v})`:type==='lift'?`translateY(${-8*v}px)`:type==='scale'?`${base} scale(${1+.15*v})`:type==='rotate'?`rotate(${90*v}deg)`:`translateX(${5*v}px)`},300,26);el.addEventListener('pointerenter',()=>{if(innerWidth>768&&pointer.matches&&!reduced.matches)motion.to(1)});el.addEventListener('pointerleave',()=>motion.to(0));el.addEventListener('blur',()=>motion.to(0))});
-    const images={office:heroVideo.poster,consult:$('#trust-image').src};
+    const images={office:'__OFFICE__',consult:$('#trust-image').src};
     $$('[data-image]').forEach(img=>{img.src=images[img.dataset.image]});
     const trustData=[{words:['Visão','Clara.','Gestão','Próxima.'],title:'Escuta antes de tudo.',text:'O seu contexto orienta nosso trabalho.',image:images.consult,alt:'Mãos analisando um relatório em uma reunião'},{words:['Menos','Ruído.','Mais','Direção.'],title:'Organização que faz sentido.',text:'Mais espaço para cuidar do seu negócio.',image:images.office,alt:'Escritório com arquitetura contemporânea e luz natural'},{words:['Seu','Momento.','Próximo','Passo.'],title:'Uma parceria contínua.',text:'Clareza para as escolhas de amanhã.',image:images.consult,alt:'Análise conjunta de documentos de uma empresa'}];
     let trustIndex=0,trustToken=0;const trustMotion=spring(1,v=>{$('#trust-image').style.opacity=String(v)},260,30);
@@ -756,8 +761,8 @@
     $$('[data-article]').forEach(b=>b.addEventListener('click',()=>showArticle(articles[Number(b.dataset.article)],b)));
     $$('[data-privacy]').forEach(b=>b.addEventListener('click',()=>showArticle({category:'Transparência',title:'Seus dados, sob seu controle.',body:[['','Esta página é um protótipo de apresentação. O formulário funciona apenas no navegador e não envia informações ao escritório nem salva dados em servidor.'],['','Você pode salvar um resumo no seu dispositivo. As informações digitadas são descartadas ao recarregar ou fechar a página.'],['','As fontes e fotografias estão incorporadas à página. O recurso opcional de rolagem suave é carregado do CDN jsDelivr. Não usamos ferramentas de publicidade ou análise de visitantes.']]},b)));
     const form=$('#contact-form');form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const data=Object.fromEntries(new FormData(form));const name=data.nome.trim();if(!name){form.elements.nome.setCustomValidity('Informe seu nome.');form.elements.nome.reportValidity();return}const first=name.split(/\s+/)[0];$('#success-message').textContent=`${first}, confira suas informações abaixo. Esta é uma demonstração: nenhuma solicitação foi enviada ao escritório.`;const dl=$('#success-summary');dl.replaceChildren();[['Nome',name],['E-mail',data.email],['Interesse',data.servico],['Sua mensagem',data.mensagem]].forEach(([label,value])=>{if(!value)return;const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value;dl.append(dt,dd)});if(downloadURL)URL.revokeObjectURL(downloadURL);downloadURL=URL.createObjectURL(new Blob([`CASTRO ASSOCIADOS — Resumo da conversa\n\nNome: ${name}\nE-mail: ${data.email}\nInteresse: ${data.servico}\n\n${data.mensagem||''}\n\nDemonstração local. Nenhuma solicitação foi enviada ao escritório.`],{type:'text/plain;charset=utf-8'}));$('#download-summary').href=downloadURL;form.hidden=true;$('#contact-success').hidden=false;$('#contact-dialog').scrollTop=0;$('#download-summary').focus({preventScroll:true})});form.elements.nome.addEventListener('input',()=>form.elements.nome.setCustomValidity(''));$('#edit-summary').addEventListener('click',()=>{form.hidden=false;$('#contact-success').hidden=true;form.elements.nome.focus()});
-    if(reduced.matches)heroVideo.pause();else heroVideo.play().catch(()=>{});
-    reduced.addEventListener('change',()=>{if(reduced.matches){heroVideo.pause();finishLoader();lenis?.destroy();lenis=null;$$('[data-reveal]').forEach(el=>{el.style.opacity='1';el.style.transform='none'});ghostMotion.forEach(el=>el.style.transform='none');for(const s of springs){s.x=s.target;s.v=0;s.apply(s.target);const done=s.done;s.done=null;done?.()}springs.clear()}else heroVideo.play().catch(()=>{})});
+    if(reduced.matches)heroVideo?.pause();else heroVideo?.play().catch(()=>{});
+    reduced.addEventListener('change',()=>{if(reduced.matches){heroVideo?.pause();finishLoader();lenis?.destroy();lenis=null;$$('[data-reveal]').forEach(el=>{el.style.opacity='1';el.style.transform='none'});ghostMotion.forEach(el=>el.style.transform='none');for(const s of springs){s.x=s.target;s.v=0;s.apply(s.target);const done=s.done;s.done=null;done?.()}springs.clear()}else heroVideo?.play().catch(()=>{})});
     addEventListener('pagehide',()=>{timers.forEach(clearTimeout);if(downloadURL)URL.revokeObjectURL(downloadURL)});
   })();
   </script>
