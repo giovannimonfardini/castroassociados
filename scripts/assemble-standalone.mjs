@@ -20,6 +20,7 @@ const assets = {
   '__CHIP_OFFICE__': ['images/chips/office.jpg', 'image/jpeg'],
   '__LOGO__': ['images/logo1.png', 'image/png'],
   '__LOGO_DARK__': ['images/logo-dark.png', 'image/png'],
+  '__FAVICON__': ['images/favicon.png', 'image/png'],
   '__HERO_VIDEO__': ['videos/vd01.mp4', 'video/mp4'],
   '__SERVICES_PERSON__': ['images/services-professional.png', 'image/png'],
   '__DASHBOARD_TABLET__': ['images/mockup.png', 'image/png'],
