@@ -259,6 +259,71 @@
     @media(max-width:640px){.facilities.benefits-showcase{margin-top:.5rem}.benefits-copy .eyebrow{position:relative;top:auto;left:auto;max-width:100%;margin-bottom:1rem}.benefits-copy h2{margin-top:0}.benefits-visual{top:-.75rem;left:4%;width:92%}.section-heading h2{font-size:clamp(28px,8.4vw,2.7rem)}.timeline .process-heading h2{font-size:clamp(28px,8vw,2.5rem)}.programs-showcase .service-button{min-height:0}.lead-squares span:nth-child(3),.lead-squares span:nth-child(5){display:none}}
     @media(max-width:480px){.lead-title{font-size:clamp(24px,7.6vw,40px)}}
     @media(max-width:360px){.service-stack .bento-content{min-height:11.25rem}.reviews-panel{padding:1.25rem}.reviews-btn{padding-inline:1.25rem}}
+    /* Blog / Publicações de artigos */
+    .blog-showcase{margin:.75rem 0;background:#f6f8f6;border-radius:var(--radius-lg);padding:5.5rem 2.5rem}
+    .blog-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3.25rem}
+    .blog-heading h2{margin-top:1rem;font-size:clamp(2.65rem,4vw,3.8rem);line-height:1.06;letter-spacing:-.05em}
+    .blog-heading h2 em{font-style:normal;color:#199962}
+    .blog-heading>p{max-width:25rem;font-size:max(14px,.95rem);color:var(--ink-soft);line-height:1.6}
+    .blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+    .blog-card{display:flex;flex-direction:column;width:100%;height:100%;padding:0;background:white;border:1px solid #e2e8e3;border-radius:1.5rem;overflow:hidden;text-align:left;box-shadow:0 .5rem 1.5rem rgba(18,56,42,.04);transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s,border-color .3s}
+    .blog-card:hover{transform:translateY(-.35rem);border-color:rgba(25,153,98,.45);box-shadow:0 1.25rem 2.75rem rgba(18,56,42,.1)}
+    .blog-thumb{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;background:var(--brand-deep)}
+    .blog-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+    .blog-card:hover .blog-thumb img{transform:scale(1.05)}
+    .blog-badge{position:absolute;top:1rem;left:1rem;z-index:1;padding:.35rem .85rem;border-radius:var(--pill);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);color:var(--brand-deep);font-size:max(11px,.7rem);font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+    .blog-body{display:flex;flex-direction:column;flex:1;padding:1.6rem}
+    .blog-meta{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:.9rem;font-size:max(12px,.78rem);color:var(--ink-soft)}
+    .blog-meta span{display:inline-flex;align-items:center;gap:.4rem}
+    .blog-meta svg{width:.95rem;height:.95rem;color:#199962;stroke-width:1.8}
+    .blog-body h3{font-size:1.4rem;line-height:1.22;letter-spacing:-.035em;color:var(--foreground)}
+    .blog-body p{margin:.75rem 0 1.5rem;font-size:max(13px,.88rem);line-height:1.6;color:var(--ink-soft)}
+    .blog-footer{margin-top:auto;padding-top:1rem;border-top:1px solid var(--hairline);display:flex;justify-content:space-between;align-items:center;width:100%;font-size:max(12px,.8rem);font-weight:500;color:#199962}
+    .blog-footer svg{width:1.1rem;height:1.1rem;transition:transform .25s}
+    .blog-card:hover .blog-footer svg{transform:translate(2px,-2px)}
+    .intro-quote{max-width:44rem}
+    .lead-content>p{max-width:38rem}
+    @media(max-width:1024px){.blog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.blog-heading{flex-direction:column;align-items:flex-start;gap:1.25rem}.blog-heading>p{max-width:34rem}}
+    @media(max-width:640px){.blog-showcase{margin:.5rem 0;padding:3.75rem 1.25rem;border-radius:1.5rem}.blog-heading{margin-bottom:2rem}.blog-grid{grid-template-columns:1fr;gap:1.1rem}.blog-body{padding:1.35rem}.blog-body h3{font-size:1.3rem}}
+    /* Implantação ERP & Reforma Tributária (Seção Interativa) */
+    .erp-showcase{margin:.75rem 0;background:linear-gradient(135deg,#0d271e 0%,#12382a 58%,#194c38 100%);color:white;border-radius:var(--radius-lg);padding:5.5rem 3.5rem;position:relative;isolation:isolate;overflow:hidden}
+    .erp-showcase::before{content:'';position:absolute;inset:0;z-index:-1;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3rem),repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3rem);pointer-events:none}
+    .erp-layout{display:grid;grid-template-columns:1.05fr 1.15fr;gap:3.5rem;align-items:start;max-width:84rem;margin:0 auto}
+    .erp-intro .eyebrow{color:var(--brand-light)}
+    .erp-intro .eyebrow::before{background:var(--brand-light)}
+    .erp-intro h2{margin-top:1rem;font-size:clamp(2.5rem,3.8vw,3.75rem);line-height:1.06;letter-spacing:-.05em}
+    .erp-intro h2 em{font-style:normal;color:var(--brand-light)}
+    .erp-quote-card{margin-top:2rem;padding:1.85rem 2rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:1.35rem;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .erp-quote-head{display:flex;align-items:center;gap:.65rem;padding-bottom:.75rem;margin-bottom:1rem;border-bottom:1.5px solid rgba(255,255,255,.35);font-size:1.45rem;font-weight:500;letter-spacing:-.03em;color:white}
+    .erp-quote-head span{color:var(--brand-light);font-weight:500}
+    .erp-quote-card p{font-size:max(14px,1rem);line-height:1.65;color:rgba(255,255,255,.9)}
+    .erp-reform-callout{margin-top:1.1rem;padding:1.35rem 1.6rem;background:rgba(25,153,98,.18);border:1px solid rgba(191,213,168,.28);border-radius:1.15rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start}
+    .erp-reform-icon{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:.75rem;background:var(--brand-light);color:var(--brand-deep);flex-shrink:0}
+    .erp-reform-callout strong{display:block;font-size:1.05rem;font-weight:500;color:white}
+    .erp-reform-callout p{margin-top:.3rem;font-size:max(13px,.86rem);line-height:1.55;color:rgba(255,255,255,.82)}
+    .erp-interactive{background:white;color:var(--foreground);border-radius:1.75rem;padding:2rem;box-shadow:0 1.75rem 4rem rgba(6,22,16,.28)}
+    .erp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;padding:.35rem;background:var(--surface);border-radius:1rem}
+    .erp-tab{padding:.85rem .9rem;border-radius:.75rem;background:transparent;font-size:max(12px,.82rem);font-weight:500;line-height:1.25;color:var(--ink-soft);text-align:center;transition:background .2s,color .2s,box-shadow .2s}
+    .erp-tab:hover:not([aria-selected=true]){color:var(--foreground);background:rgba(255,255,255,.6)}
+    .erp-tab[aria-selected=true]{background:#199962;color:white;box-shadow:0 .35rem .9rem rgba(25,153,98,.25)}
+    .erp-panel{padding-top:1.75rem}
+    .erp-panel-badge{display:inline-flex;align-items:center;gap:.45rem;padding:.35rem .8rem;border-radius:var(--pill);background:#19996217;color:#199962;font-size:max(11px,.7rem);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+    .erp-panel h3{margin-top:.9rem;font-size:1.65rem;line-height:1.18;letter-spacing:-.04em;color:var(--foreground)}
+    .erp-panel>p{margin-top:.65rem;font-size:max(13px,.9rem);line-height:1.6;color:var(--ink-soft)}
+    .erp-checklist{list-style:none;padding:0;margin:1.35rem 0 0;display:grid;gap:.65rem}
+    .erp-check-item{display:flex;align-items:flex-start;gap:.75rem;padding:.9rem 1rem;background:var(--surface);border:1px solid transparent;border-radius:.9rem;font-size:max(13px,.85rem);line-height:1.45;color:var(--foreground);transition:border-color .2s,background .2s}
+    .erp-check-item svg{width:1.1rem;height:1.1rem;color:#199962;margin-top:.1rem;flex-shrink:0}
+    .erp-selector{margin-top:1.5rem;padding-top:1.35rem;border-top:1px solid var(--hairline)}
+    .erp-selector-label{display:block;font-size:max(11px,.72rem);font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:.75rem}
+    .erp-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+    .erp-chip{padding:.55rem .9rem;border-radius:var(--pill);border:1px solid var(--hairline);background:white;font-size:max(12px,.78rem);font-weight:500;color:var(--ink-soft);transition:all .2s}
+    .erp-chip:hover{border-color:#199962;color:var(--foreground)}
+    .erp-chip[aria-pressed=true]{background:var(--brand-deep);border-color:var(--brand-deep);color:white}
+    .erp-actions{margin-top:1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .erp-actions .pill{flex:1;background:#199962;color:white;justify-content:space-between;padding:1rem 1.4rem}
+    .erp-actions .pill:hover{background:var(--brand-deep)}
+    @media(max-width:1050px){.erp-showcase{padding:4rem 2rem}.erp-layout{grid-template-columns:1fr;gap:2.5rem}}
+    @media(max-width:640px){.erp-showcase{margin:.5rem 0;padding:3.25rem 1.25rem;border-radius:1.5rem}.erp-quote-card{padding:1.35rem}.erp-quote-head{font-size:1.25rem}.erp-interactive{padding:1.35rem;border-radius:1.35rem}.erp-tabs{grid-template-columns:1fr}.erp-tab{text-align:left;padding:.75rem 1rem}.erp-panel h3{font-size:1.4rem}.erp-actions .pill{width:100%}}
   </style>
 </head>
 <body>
@@ -275,6 +340,7 @@
     <symbol id="chart-icon" viewBox="0 0 24 24"><path d="M5 19V9M12 19V5M19 19v-7"/><path d="M3 19h18"/></symbol>
     <symbol id="pause-icon" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></symbol>
     <symbol id="play-icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></symbol>
+    <symbol id="calendar-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
   </defs></svg>
   <a class="skip" href="#servicos">Pular para os serviços</a>
   <div class="loader" aria-hidden="true"><img class="logo-image" src="__LOGO__" width="1054" height="501" alt=""><div class="loader-track"><div class="loader-fill"></div></div></div>
@@ -291,9 +357,9 @@
         </nav>
       </header>
       <div class="lead-content">
-        <div class="lead-proof lead-in" style="--delay:100ms"><span class="lead-avatars" aria-hidden="true"><img src="__CHIP_COMPASS__" width="128" height="128" alt=""><img src="__CHIP_SHIELD__" width="128" height="128" alt=""><img src="__CHIP_PEOPLE__" width="128" height="128" alt=""></span><span>Contábil, fiscal e pessoal em um só lugar</span></div>
+        <div class="lead-proof lead-in" style="--delay:100ms"><span class="lead-avatars" aria-hidden="true"><img src="__CHIP_COMPASS__" width="128" height="128" alt=""><img src="__CHIP_SHIELD__" width="128" height="128" alt=""><img src="__CHIP_PEOPLE__" width="128" height="128" alt=""></span><span>Contabilidade, gestão tributária, custos e financeiro</span></div>
         <h1 class="lead-title" id="hero-title"><span class="lead-in" style="--delay:200ms">Seus números em ordem.</span><span class="lead-in" style="--delay:300ms">Clareza para <em>crescer.</em></span></h1>
-        <p class="lead-in" style="--delay:400ms">Contabilidade que traduz dados em decisões melhores e abre espaço para o futuro do seu negócio, com acompanhamento próximo de quem entende a sua rotina.</p>
+        <p class="lead-in" style="--delay:400ms">Somos a Castro Associados. Garantimos compliance, controle e suporte qualificado à tomada de decisão com atuação integrada em contabilidade, gestão tributária, custos e financeiro.</p>
         <div class="lead-in" style="--delay:550ms"><button class="lead-cta lead-cta--big" data-contact>Vamos conversar<span class="lead-cta-icon"><svg aria-hidden="true"><use href="#arrow"/></svg></span></button></div>
         <div class="lead-floats" aria-hidden="true">
           <div class="lead-badge lead-in lead-badge--left" style="--delay:600ms"><span class="lead-badge-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Obrigações</b><small>sempre em dia</small></span></div>
@@ -313,7 +379,7 @@
         <span class="intro-host-text"><strong id="intro-quote-label">Castro Associados</strong><small>Contabilidade consultiva</small></span>
         <button class="intro-call" data-contact aria-label="Conversar com a Castro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></button>
       </div>
-      <blockquote class="intro-quote" data-reveal data-delay="90"><p>“Somos a Castro Associados. Unimos técnica, estratégia e proximidade para transformar a rotina contábil em informação clara e apoiar cada próxima decisão do seu negócio.”</p></blockquote>
+      <blockquote class="intro-quote" data-reveal data-delay="90"><p>“Somos a Castro Associados. Trabalhamos para que sua empresa tenha compliance, controle e suporte qualificado à tomada de decisão, ancorados em atuação integrada em contabilidade, gestão tributária, custos e financeiro. Unimos técnica, estratégia e proximidade para transformar a rotina contábil em informação clara e apoiar cada próxima decisão do seu negócio.”</p></blockquote>
       <div class="intro-marquees" aria-label="O que fazemos">
         <div class="marquee-row"><div class="marquee-track marquee-left"><ul class="marquee-group"><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Contabilidade consultiva</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Gestão fiscal</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Departamento pessoal</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Abertura de empresas</li><li class="marquee-chip"><img src="__CHIP_MEETING__" width="128" height="128" alt="">Leitura de resultados</li></ul><ul class="marquee-group" aria-hidden="true"><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Contabilidade consultiva</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Gestão fiscal</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Departamento pessoal</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Abertura de empresas</li><li class="marquee-chip"><img src="__CHIP_MEETING__" width="128" height="128" alt="">Leitura de resultados</li></ul><ul class="marquee-group" aria-hidden="true"><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Contabilidade consultiva</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Gestão fiscal</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Departamento pessoal</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Abertura de empresas</li><li class="marquee-chip"><img src="__CHIP_MEETING__" width="128" height="128" alt="">Leitura de resultados</li></ul><ul class="marquee-group" aria-hidden="true"><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Contabilidade consultiva</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Gestão fiscal</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Departamento pessoal</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Abertura de empresas</li><li class="marquee-chip"><img src="__CHIP_MEETING__" width="128" height="128" alt="">Leitura de resultados</li></ul></div></div>
         <div class="marquee-row"><div class="marquee-track marquee-right"><ul class="marquee-group"><li class="marquee-chip"><img src="__CHIP_OFFICE__" width="128" height="128" alt="">Atendimento próximo</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Obrigações em dia</li><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Decisões com clareza</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Rotina organizada</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Bases para crescer</li></ul><ul class="marquee-group" aria-hidden="true"><li class="marquee-chip"><img src="__CHIP_OFFICE__" width="128" height="128" alt="">Atendimento próximo</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Obrigações em dia</li><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Decisões com clareza</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Rotina organizada</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Bases para crescer</li></ul><ul class="marquee-group" aria-hidden="true"><li class="marquee-chip"><img src="__CHIP_OFFICE__" width="128" height="128" alt="">Atendimento próximo</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Obrigações em dia</li><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Decisões com clareza</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Rotina organizada</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Bases para crescer</li></ul><ul class="marquee-group" aria-hidden="true"><li class="marquee-chip"><img src="__CHIP_OFFICE__" width="128" height="128" alt="">Atendimento próximo</li><li class="marquee-chip"><img src="__CHIP_SHIELD__" width="128" height="128" alt="">Obrigações em dia</li><li class="marquee-chip"><img src="__CHIP_COMPASS__" width="128" height="128" alt="">Decisões com clareza</li><li class="marquee-chip"><img src="__CHIP_PEOPLE__" width="128" height="128" alt="">Rotina organizada</li><li class="marquee-chip"><img src="__CHIP_BUILDING__" width="128" height="128" alt="">Bases para crescer</li></ul></div></div>
@@ -355,9 +421,9 @@
     <section class="programs programs-showcase section" id="servicos" data-section-name="Soluções contábeis detalhadas" aria-labelledby="services-heading">
       <div class="programs-heading"><div class="programs-heading-copy" data-reveal><span class="eyebrow">Soluções contábeis</span><h2 id="services-heading">Tudo que sua empresa precisa <em>em um só lugar.</em></h2><p>Da primeira ideia à rotina de uma empresa em crescimento. Quatro frentes conectadas para organizar, simplificar e apoiar decisões melhores.</p></div><div class="programs-highlight" data-reveal data-delay="100"><div class="programs-proof"><svg aria-hidden="true"><use href="#check-icon"/></svg><strong>Excelência e tradição</strong></div><div class="programs-portrait"><img src="__SERVICES_PERSON__" width="1024" height="1536" loading="lazy" alt="Profissional consultando informações no celular"></div><span class="programs-float one" aria-hidden="true"><svg><use href="#check-icon"/></svg></span><span class="programs-float two" aria-hidden="true"><svg><use href="#check-icon"/></svg></span></div></div>
       <ul class="service-list">
-        <li class="service-row" data-reveal><button class="service-button" aria-expanded="false" aria-controls="service-0"><span class="service-index">01</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Contabilidade consultiva</strong><p>Informações contábeis traduzidas em direção para decisões mais claras e uma gestão com visão de futuro.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-0" hidden><p>Transforme a rotina contábil em informação útil. Organizamos os registros e acompanhamos seus demonstrativos para que você entenda o momento da empresa.</p><ul><li>Escrituração e demonstrações contábeis</li><li>Leitura de resultados e indicadores</li><li>Acompanhamento próximo da gestão</li></ul><button class="pill green" data-contact data-service="Contabilidade consultiva">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
-        <li class="service-row" data-reveal data-delay="90"><button class="service-button" aria-expanded="false" aria-controls="service-1"><span class="service-index">02</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Gestão fiscal</strong><p>Obrigações organizadas e análise cuidadosa do cenário tributário da sua empresa.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-1" hidden><p>Uma visão cuidadosa das obrigações da sua empresa, com organização de documentos e análise do enquadramento conforme a realidade do negócio.</p><ul><li>Apuração e acompanhamento de tributos</li><li>Organização das obrigações fiscais</li><li>Análise do cenário tributário</li></ul><button class="pill green" data-contact data-service="Gestão fiscal">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
-        <li class="service-row" data-reveal data-delay="180"><button class="service-button" aria-expanded="false" aria-controls="service-2"><span class="service-index">03</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Departamento pessoal</strong><p>Precisão nas rotinas trabalhistas e cuidado com as pessoas em cada etapa.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-2" hidden><p>Apoiamos os processos do ciclo de trabalho, conectando as informações da sua equipe às rotinas do departamento pessoal.</p><ul><li>Folha de pagamento e encargos</li><li>Admissões, férias e desligamentos</li><li>Apoio às rotinas do empregador</li></ul><button class="pill green" data-contact data-service="Departamento pessoal">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
+        <li class="service-row" data-reveal><button class="service-button" aria-expanded="false" aria-controls="service-0"><span class="service-index">01</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Contabilidade consultiva</strong><p>Relatórios Contábeis traduzidos em informações essenciais para a tomada de decisão de forma mais clara e com visão de futuro.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-0" hidden><p>Transforme a rotina contábil em informação útil. Organizamos os registros e acompanhamos seus demonstrativos para que você entenda o momento da empresa.</p><ul><li>Escrituração e demonstrações contábeis</li><li>Leitura de resultados e indicadores</li><li>Acompanhamento próximo da gestão</li></ul><button class="pill green" data-contact data-service="Contabilidade consultiva">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
+        <li class="service-row" data-reveal data-delay="90"><button class="service-button" aria-expanded="false" aria-controls="service-1"><span class="service-index">02</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Gestão fiscal</strong><p>Avaliação cuidadosa e análise do cenário tributário da sua empresa.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-1" hidden><p>Uma visão cuidadosa das obrigações da sua empresa, com organização de documentos e análise do enquadramento conforme a realidade do negócio.</p><ul><li>Apuração e acompanhamento de tributos</li><li>Organização das obrigações fiscais</li><li>Análise do cenário tributário</li></ul><button class="pill green" data-contact data-service="Gestão fiscal">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
+        <li class="service-row" data-reveal data-delay="180"><button class="service-button" aria-expanded="false" aria-controls="service-2"><span class="service-index">03</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Departamento pessoal</strong><p>Execução de rotinas trabalhistas entregando cuidado com as pessoas em todas as etapas.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-2" hidden><p>Apoiamos os processos do ciclo de trabalho, conectando as informações da sua equipe às rotinas do departamento pessoal.</p><ul><li>Folha de pagamento e encargos</li><li>Admissões, férias e desligamentos</li><li>Apoio às rotinas do empregador</li></ul><button class="pill green" data-contact data-service="Departamento pessoal">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
         <li class="service-row" data-reveal data-delay="270"><button class="service-button" aria-expanded="false" aria-controls="service-3"><span class="service-index">04</span><span class="service-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span><span class="service-copy"><strong>Abertura de empresas</strong><p>Uma base organizada para transformar sua ideia em empresa com mais tranquilidade.</p></span><span class="service-card-footer" aria-hidden="true"><svg><use href="#arrow"/></svg></span></button><div class="service-more" id="service-3" hidden><p>Comece com as perguntas certas. Entendemos sua atividade e acompanhamos os passos de formalização, considerando a estrutura e as necessidades do negócio.</p><ul><li>Orientação sobre a estrutura da empresa</li><li>Acompanhamento da formalização</li><li>Organização da primeira rotina contábil</li></ul><button class="pill green" data-contact data-service="Abertura de empresas">Conversar sobre este serviço<svg aria-hidden="true"><use href="#arrow"/></svg></button></div></li>
       </ul>
     </section>
@@ -386,13 +452,145 @@
     <section class="process section timeline" id="processo" data-section-name="Como trabalhamos" aria-labelledby="process-title"><div class="process-heading"><span class="eyebrow">Como trabalhamos</span><h2 id="process-title">Quatro passos.<br>Mais <em>tranquilidade.</em></h2></div><div class="process-grid"><article class="process-cell"><span class="number">01</span><h3>Conversa inicial</h3><p>Escutamos seus desafios, conhecemos a operação e identificamos prioridades.</p></article><article class="process-cell"><span class="number">02</span><h3>Um plano para você</h3><p>Definimos o escopo, as entregas e uma forma de trabalho que faz sentido.</p></article><article class="process-cell"><span class="number">03</span><h3>A gente organiza</h3><p>Estruturamos informações e rotinas para deixar o dia a dia mais simples.</p></article><article class="process-cell"><span class="number">04</span><h3>Seguimos por perto</h3><p>Esclarecemos dúvidas e acompanhamos suas próximas decisões, etapa por etapa.</p></article></div></section>
     <!-- SECTION 09 — CONTEÚDOS / INSIGHTS -->
     <section class="insights section" id="conteudos" data-section-name="Conteúdos / Insights" aria-labelledby="insights-title"><div class="section-heading" data-reveal><div><span class="eyebrow">Para pensar seu negócio</span><h2 id="insights-title">Boas perguntas.<br>Novas perspectivas.</h2></div><p>Ideias práticas para olhar a gestão com mais clareza, um assunto de cada vez.</p></div><div class="insight-grid"><div data-reveal><button class="insight-card" data-article="0" data-hover="lift"><span class="card-number">01</span><span class="category">GESTÃO</span><h3>O que os números dizem sobre o seu negócio?</h3><p>Três pontos para transformar informação financeira em decisões mais claras.</p><span class="read-more">Ler conteúdo<svg aria-hidden="true"><use href="#arrow-up"/></svg></span></button></div><div data-reveal data-delay="120"><button class="insight-card" data-article="1" data-hover="lift"><span class="card-number">02</span><span class="category">ORGANIZAÇÃO</span><h3>Uma rotina financeira mais leve começa aqui.</h3><p>Pequenos hábitos que trazem organização para o dia a dia da empresa.</p><span class="read-more">Ler conteúdo<svg aria-hidden="true"><use href="#arrow-up"/></svg></span></button></div><div data-reveal data-delay="240"><button class="insight-card" data-article="2" data-hover="lift"><span class="card-number">03</span><span class="category">NOVOS NEGÓCIOS</span><h3>Antes de abrir sua empresa, faça boas perguntas.</h3><p>Um ponto de partida para tirar sua ideia do papel com mais clareza.</p><span class="read-more">Ler conteúdo<svg aria-hidden="true"><use href="#arrow-up"/></svg></span></button></div></div></section>
-    <!-- SECTION 10 — RESULTADOS / NÚMEROS -->
-    <section class="results-section" id="resultados" data-section-name="Resultados / Números" aria-labelledby="results-title">
+    <!-- SECTION 10 — BLOG / PUBLICAÇÕES DE ARTIGOS -->
+    <section class="blog-showcase section" id="artigos" data-section-name="Blog e Artigos" aria-labelledby="blog-title">
+      <div class="blog-heading" data-reveal>
+        <div>
+          <span class="eyebrow">Publicações &amp; Artigos</span>
+          <h2 id="blog-title">Análises e visão prática<br><em>para a sua gestão.</em></h2>
+        </div>
+        <p>Artigos sobre compliance, gestão tributária, custos e finanças para apoiar decisões seguras em cada etapa da sua empresa.</p>
+      </div>
+      <div class="blog-grid">
+        <div data-reveal>
+          <button class="blog-card" data-article="3" aria-label="Ler artigo: Compliance contábil e tributário: como evitar riscos e ganhar previsibilidade">
+            <div class="blog-thumb">
+              <img src="__CONSULT__" width="1536" height="1024" loading="lazy" alt="Reunião estratégica e análise de relatórios">
+              <span class="blog-badge">Tributário &amp; Compliance</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><svg aria-hidden="true"><use href="#calendar-icon"/></svg>Publicação recente</span>
+                <span><svg aria-hidden="true"><use href="#clock-icon"/></svg>4 min de leitura</span>
+              </div>
+              <h3>Compliance contábil e tributário: como ganhar previsibilidade</h3>
+              <p>Entenda como o alinhamento contínuo entre apuração fiscal e controle contábil protege o caixa e apoia o planejamento.</p>
+              <span class="blog-footer">Ler artigo completo<svg aria-hidden="true"><use href="#arrow-up"/></svg></span>
+            </div>
+          </button>
+        </div>
+        <div data-reveal data-delay="120">
+          <button class="blog-card" data-article="4" aria-label="Ler artigo: Gestão integrada de custos e financeiro na tomada de decisão">
+            <div class="blog-thumb">
+              <img src="__OFFICE__" width="1314" height="1197" loading="lazy" alt="Ambiente corporativo da Castro Associados">
+              <span class="blog-badge">Custos &amp; Financeiro</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><svg aria-hidden="true"><use href="#calendar-icon"/></svg>Publicação recente</span>
+                <span><svg aria-hidden="true"><use href="#clock-icon"/></svg>5 min de leitura</span>
+              </div>
+              <h3>Gestão integrada de custos e financeiro na tomada de decisão</h3>
+              <p>Como conectar estrutura de custos, margens e fluxo de caixa aos relatórios contábeis para enxergar o resultado real da operação.</p>
+              <span class="blog-footer">Ler artigo completo<svg aria-hidden="true"><use href="#arrow-up"/></svg></span>
+            </div>
+          </button>
+        </div>
+        <div data-reveal data-delay="240">
+          <button class="blog-card" data-article="5" aria-label="Ler artigo: Contabilidade consultiva: transformando relatórios em direção estratégica">
+            <div class="blog-thumb">
+              <img src="__CARD01__" width="940" height="1672" loading="lazy" alt="Análise consultiva e indicadores de desempenho">
+              <span class="blog-badge">Estratégia</span>
+            </div>
+            <div class="blog-body">
+              <div class="blog-meta">
+                <span><svg aria-hidden="true"><use href="#calendar-icon"/></svg>Publicação recente</span>
+                <span><svg aria-hidden="true"><use href="#clock-icon"/></svg>4 min de leitura</span>
+              </div>
+              <h3>Contabilidade consultiva: relatórios que orientam o crescimento</h3>
+              <p>Quais indicadores observar mensalmente no balancete e na DRE para antecipar cenários e guiar os próximos passos do negócio.</p>
+              <span class="blog-footer">Ler artigo completo<svg aria-hidden="true"><use href="#arrow-up"/></svg></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION 10B — RESULTADOS / NÚMEROS (OCULTA) -->
+    <section class="results-section" id="resultados" data-section-name="Resultados / Números" data-section-hidden="true" aria-labelledby="results-title" hidden>
       <div class="results-copy"><h2 id="results-title">Nossos números<br>contam histórias.</h2><p>Organização, proximidade e atenção em cada etapa. Conheça os indicadores que ajudam a contar a trajetória de uma parceria contábil.</p><div class="results-actions"><button class="pill light" data-contact data-service="Contabilidade consultiva">Trocar contabilidade</button><button class="pill green" data-contact data-service="Abertura de empresas">Abrir empresa</button></div><p class="results-note">Prévia de layout · números ilustrativos da referência, sujeitos à confirmação.</p></div>
       <dl class="results-metrics" aria-label="Indicadores ilustrativos, ainda não confirmados pela Castro"><div class="results-metric"><dt>Empresas atendidas</dt><dd>2000+</dd></div><div class="results-metric"><dt>Avaliações 5 estrelas</dt><dd>99%</dd></div><div class="results-metric"><dt>Média para abertura de CNPJ</dt><dd>3 dias</dd></div></dl>
     </section>
-    <!-- SECTION 11 — DEPOIMENTOS -->
-    <section class="reviews section" id="depoimentos" data-section-name="Depoimentos" aria-labelledby="testimonials-title">
+    <!-- SECTION 11 — IMPLANTAÇÃO ERP & REFORMA TRIBUTÁRIA (INTERATIVA) -->
+    <section class="erp-showcase section" id="erp-reforma" data-section-name="Implantação ERP e Reforma Tributária" aria-labelledby="erp-title">
+      <div class="erp-layout">
+        <div class="erp-intro" data-reveal>
+          <span class="eyebrow">Tecnologia &amp; Transição Fiscal</span>
+          <h2 id="erp-title">Implantação de ERP e ajuste para a nova <em>Reforma Tributária.</em></h2>
+          <div class="erp-quote-card">
+            <div class="erp-quote-head"><span aria-hidden="true">—</span><strong>Implantação ERP</strong></div>
+            <p>Configuração de módulos administrativos com expertise técnica e mão de obra dedicada para agilizar projetos complexos.</p>
+          </div>
+          <div class="erp-reform-callout">
+            <span class="erp-reform-icon" aria-hidden="true"><svg><use href="#shield-check"/></svg></span>
+            <div>
+              <strong>Preparação para a Reforma Tributária</strong>
+              <p>Parametrizamos seu sistema e revisamos regras fiscais, cadastros e apurações (IBS e CBS) para uma transição segura, com compliance e controle de ponta a ponta.</p>
+            </div>
+          </div>
+        </div>
+        <div class="erp-interactive" data-reveal data-delay="120">
+          <div class="erp-tabs" role="tablist" aria-label="Frentes de atuação em ERP e Reforma Tributária">
+            <button class="erp-tab" role="tab" aria-selected="true" tabindex="0" data-erp-tab="0" aria-controls="erp-panel-0">01 · Implantação ERP</button>
+            <button class="erp-tab" role="tab" aria-selected="false" tabindex="-1" data-erp-tab="1" aria-controls="erp-panel-1">02 · Reforma Tributária</button>
+            <button class="erp-tab" role="tab" aria-selected="false" tabindex="-1" data-erp-tab="2" aria-controls="erp-panel-2">03 · Gestão Integrada</button>
+          </div>
+          <div class="erp-panel" id="erp-panel-0" role="tabpanel" data-erp-panel="0">
+            <span class="erp-panel-badge">Módulos Administrativos</span>
+            <h3>Configuração técnica com mão de obra dedicada</h3>
+            <p>Configuração de módulos administrativos com expertise técnica e mão de obra dedicada para agilizar projetos complexos, conectando operação e contabilidade desde o primeiro dia.</p>
+            <ul class="erp-checklist">
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Parametrização de módulos financeiros, faturamento, compras, estoque e contábil</span></li>
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Equipe dedicada para destravar etapas críticas e acelerar a entrada em operação</span></li>
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Estruturação de plano de contas, centros de custo e regras de conciliação</span></li>
+            </ul>
+          </div>
+          <div class="erp-panel" id="erp-panel-1" role="tabpanel" data-erp-panel="1" hidden>
+            <span class="erp-panel-badge">Adequação Fiscal &amp; IBS/CBS</span>
+            <h3>Ajuste do ERP para a nova Reforma Tributária</h3>
+            <p>Atualizamos a inteligência fiscal do seu sistema para que a transição tributária ocorra sem inconsistências no faturamento, na apuração de créditos e no compliance.</p>
+            <ul class="erp-checklist">
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Revisão de matrizes tributárias, cadastros de itens (NCM/NBS) e regras de cálculo</span></li>
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Parametrização para o período de transição e novas alíquotas de IBS e CBS</span></li>
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Análise de impacto nos custos, formação de preços e aproveitamento de créditos</span></li>
+            </ul>
+          </div>
+          <div class="erp-panel" id="erp-panel-2" role="tabpanel" data-erp-panel="2" hidden>
+            <span class="erp-panel-badge">Contabilidade, Custos &amp; Financeiro</span>
+            <h3>Informação confiável para tomada de decisão</h3>
+            <p>Transformamos os dados gerados pelo seu ERP em relatórios claros de compliance, controle de custos e desempenho financeiro para apoiar a diretoria.</p>
+            <ul class="erp-checklist">
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Integração limpa entre movimentação operacional e escrituração contábil/fiscal</span></li>
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Eliminação de retrabalho e validação da integridade dos relatórios gerenciais</span></li>
+              <li class="erp-check-item"><svg aria-hidden="true"><use href="#check-icon"/></svg><span>Suporte técnico contínuo para evolução dos controles conforme a empresa cresce</span></li>
+            </ul>
+          </div>
+          <div class="erp-selector">
+            <span class="erp-selector-label">Selecione o foco do seu projeto (opcional):</span>
+            <div class="erp-chips" role="group" aria-label="Cenários de projeto">
+              <button type="button" class="erp-chip" aria-pressed="true" data-erp-focus="Implantação e configuração de módulos administrativos de ERP">Implantação de módulos ERP</button>
+              <button type="button" class="erp-chip" aria-pressed="false" data-erp-focus="Ajuste e parametrização para a nova Reforma Tributária">Ajuste Reforma Tributária</button>
+              <button type="button" class="erp-chip" aria-pressed="false" data-erp-focus="Mão de obra dedicada para agilizar projeto complexo de ERP">Mão de obra dedicada</button>
+              <button type="button" class="erp-chip" aria-pressed="false" data-erp-focus="Integração entre ERP, contabilidade, custos e financeiro">Integração contábil e custos</button>
+            </div>
+          </div>
+          <div class="erp-actions">
+            <button class="pill green" id="erp-cta-btn" data-contact data-service="Implantação de ERP e Reforma Tributária">Conversar sobre Implantação ERP e Reforma<svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION 11B — DEPOIMENTOS (OCULTA) -->
+    <section class="reviews section" id="depoimentos" data-section-name="Depoimentos" data-section-hidden="true" aria-labelledby="testimonials-title" hidden>
       <div class="reviews-inner">
         <div class="reviews-top">
           <div data-reveal>
@@ -476,7 +674,7 @@
     </footer>
   </main>
   <dialog id="menu-dialog" class="menu-dialog" aria-labelledby="menu-title" data-lenis-prevent><div class="menu-inner"><div class="menu-top"><img class="logo-image" id="menu-title" src="__LOGO__" width="1054" height="501" alt="Castro Associados"><button class="circle glass" data-close aria-label="Fechar menu" data-hover="rotate"><svg aria-hidden="true"><use href="#close-icon"/></svg></button></div><nav class="menu-links" aria-label="Menu completo"><a href="#servicos">Soluções.</a><a href="#parceria">Nosso jeito.</a><a href="#conteudos">Conteúdos.</a><a href="#contato">Vamos conversar.</a></nav><div class="menu-bottom"><button class="pill light" data-contact data-hover="arrow">Converse com a Castro<svg aria-hidden="true"><use href="#arrow"/></svg></button><p>Clareza hoje.<br>Possibilidades amanhã.</p></div></div></dialog>
-  <dialog id="contact-dialog" aria-labelledby="contact-title" data-lenis-prevent><div class="dialog-head"><div><span class="eyebrow">O primeiro passo</span><h2 id="contact-title">Conte um pouco<br>sobre você.</h2></div><button class="circle" data-close aria-label="Fechar conversa" data-hover="rotate"><svg aria-hidden="true"><use href="#close-icon"/></svg></button></div><p class="dialog-lead">Vamos entender o momento do seu negócio e por onde começar.</p><form id="contact-form"><label>Seu nome<input name="nome" autocomplete="name" placeholder="Como podemos chamar você?" required maxlength="100"></label><label>E-mail<input name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required maxlength="160"></label><label>Como podemos ajudar?<select name="servico"><option>Quero orientação</option><option>Contabilidade consultiva</option><option>Gestão fiscal</option><option>Departamento pessoal</option><option>Abertura de empresas</option></select></label><label>Seu momento <span class="optional">(opcional)</span><textarea name="mensagem" rows="3" placeholder="Suas dúvidas, seus planos, o que você precisa..." maxlength="2000"></textarea></label><p class="form-note">Demonstração: nenhuma informação é enviada. Você pode revisar e salvar um resumo da conversa.</p><button class="pill green" type="submit" data-hover="arrow">Preparar conversa<svg aria-hidden="true"><use href="#arrow"/></svg></button></form><div class="success" id="contact-success" hidden aria-live="polite"><span class="success-icon"><svg aria-hidden="true"><use href="#check-icon"/></svg></span><h3>Seu resumo está pronto.</h3><p id="success-message"></p><dl id="success-summary"></dl><div class="success-actions"><a class="pill green" id="download-summary" download="resumo-casto.txt">Salvar resumo<svg aria-hidden="true"><use href="#arrow"/></svg></a><button class="pill outline" id="edit-summary">Editar</button><button class="pill outline" data-close>Concluir</button></div></div></dialog>
+  <dialog id="contact-dialog" aria-labelledby="contact-title" data-lenis-prevent><div class="dialog-head"><div><span class="eyebrow">O primeiro passo</span><h2 id="contact-title">Conte um pouco<br>sobre você.</h2></div><button class="circle" data-close aria-label="Fechar conversa" data-hover="rotate"><svg aria-hidden="true"><use href="#close-icon"/></svg></button></div><p class="dialog-lead">Vamos entender o momento do seu negócio e por onde começar.</p><form id="contact-form"><label>Seu nome<input name="nome" autocomplete="name" placeholder="Como podemos chamar você?" required maxlength="100"></label><label>E-mail<input name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required maxlength="160"></label><label>Como podemos ajudar?<select name="servico"><option>Quero orientação</option><option>Contabilidade consultiva</option><option>Gestão fiscal</option><option>Departamento pessoal</option><option>Abertura de empresas</option><option>Implantação de ERP e Reforma Tributária</option></select></label><label>Seu momento <span class="optional">(opcional)</span><textarea name="mensagem" rows="3" placeholder="Suas dúvidas, seus planos, o que você precisa..." maxlength="2000"></textarea></label><p class="form-note">Demonstração: nenhuma informação é enviada. Você pode revisar e salvar um resumo da conversa.</p><button class="pill green" type="submit" data-hover="arrow">Preparar conversa<svg aria-hidden="true"><use href="#arrow"/></svg></button></form><div class="success" id="contact-success" hidden aria-live="polite"><span class="success-icon"><svg aria-hidden="true"><use href="#check-icon"/></svg></span><h3>Seu resumo está pronto.</h3><p id="success-message"></p><dl id="success-summary"></dl><div class="success-actions"><a class="pill green" id="download-summary" download="resumo-casto.txt">Salvar resumo<svg aria-hidden="true"><use href="#arrow"/></svg></a><button class="pill outline" id="edit-summary">Editar</button><button class="pill outline" data-close>Concluir</button></div></div></dialog>
   <dialog id="article-dialog" class="article-dialog" aria-labelledby="article-title" data-lenis-prevent><div class="dialog-head"><div><span class="eyebrow" id="article-category">Conteúdos</span><h2 id="article-title"></h2></div><button class="circle" data-close aria-label="Fechar conteúdo" data-hover="rotate"><svg aria-hidden="true"><use href="#close-icon"/></svg></button></div><div class="article-body" id="article-body"></div></dialog>
   <script>
   (()=>{
@@ -534,6 +732,11 @@
     const faqTabs=$$('.faq-tab'),faqCards=$$('.faq-card');
     function setFaqFilter(filter){faqTabs.forEach(tab=>{const active=tab.dataset.faqFilter===filter;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1});faqCards.forEach(card=>{const show=filter==='all'||card.dataset.faqCategory===filter;if(!show)card.open=false;card.hidden=!show});lenis?.resize()}
     faqTabs.forEach((tab,index)=>{tab.addEventListener('click',()=>setFaqFilter(tab.dataset.faqFilter));tab.addEventListener('keydown',event=>{let next=index;if(event.key==='ArrowRight')next=(index+1)%faqTabs.length;else if(event.key==='ArrowLeft')next=(index-1+faqTabs.length)%faqTabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=faqTabs.length-1;else return;event.preventDefault();faqTabs[next].focus();setFaqFilter(faqTabs[next].dataset.faqFilter)})});
+    const erpTabs=$$('.erp-tab'),erpPanels=$$('[data-erp-panel]'),erpChips=$$('.erp-chip'),erpCta=$('#erp-cta-btn');
+    function setErpTab(index){erpTabs.forEach((tab,i)=>{const active=i===index;tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1});erpPanels.forEach((panel,i)=>{panel.hidden=i!==index});lenis?.resize()}
+    erpTabs.forEach((tab,index)=>{tab.addEventListener('click',()=>setErpTab(index));tab.addEventListener('keydown',event=>{let next=index;if(event.key==='ArrowRight')next=(index+1)%erpTabs.length;else if(event.key==='ArrowLeft')next=(index-1+erpTabs.length)%erpTabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=erpTabs.length-1;else return;event.preventDefault();erpTabs[next].focus();setErpTab(next)})});
+    erpChips.forEach(chip=>chip.addEventListener('click',()=>{const pressed=chip.getAttribute('aria-pressed')==='true';chip.setAttribute('aria-pressed',String(!pressed))}));
+    erpCta?.addEventListener('click',()=>{const selected=erpChips.filter(c=>c.getAttribute('aria-pressed')==='true').map(c=>c.dataset.erpFocus);const msg=$('#contact-form')?.elements.mensagem;if(msg&&selected.length&&!msg.value.trim())msg.value=`Interesse em: ${selected.join('; ')}.`});
     $$('[data-hover]').forEach(el=>{const type=el.dataset.hover;const target=type==='photo'?$('img',el):type==='lift'?el:$('svg',el);if(!target)return;const base=target.style.transform;const motion=spring(0,v=>{target.style.transform=type==='photo'?`scale(${1+.03*v})`:type==='lift'?`translateY(${-8*v}px)`:type==='scale'?`${base} scale(${1+.15*v})`:type==='rotate'?`rotate(${90*v}deg)`:`translateX(${5*v}px)`},300,26);el.addEventListener('pointerenter',()=>{if(innerWidth>768&&pointer.matches&&!reduced.matches)motion.to(1)});el.addEventListener('pointerleave',()=>motion.to(0));el.addEventListener('blur',()=>motion.to(0))});
     const images={office:heroVideo.poster,consult:$('#trust-image').src};
     $$('[data-image]').forEach(img=>{img.src=images[img.dataset.image]});
@@ -544,7 +747,10 @@
     const articles=[
       {category:'Gestão',title:'O que os números dizem sobre o seu negócio?',body:[['Olhe além do saldo bancário','O saldo é um retrato de um momento. Para entender o negócio, observe também valores a receber, pagamentos previstos e despesas recorrentes.'],['Diferencie faturamento e resultado','Vender mais não significa, por si só, ter um resultado melhor. Acompanhe custos e despesas junto às receitas para compreender o que permanece na operação.'],['Crie uma rotina de acompanhamento','Reserve um momento periódico para revisar os indicadores com quem acompanha sua contabilidade. Consistência ajuda a perceber mudanças e a fazer perguntas melhores.']]},
       {category:'Organização',title:'Uma rotina financeira mais leve começa aqui.',body:[['Separe as informações','Mantenha os registros da empresa organizados e distintos das despesas pessoais. Isso torna a leitura dos resultados mais clara.'],['Reúna os documentos em um só lugar','Defina uma rotina para organizar notas, comprovantes e extratos. Combine com a equipe responsável a melhor forma e frequência de compartilhamento.'],['Antecipe a conversa','Uma mudança na equipe, uma nova atividade ou um investimento merecem ser discutidos antes de acontecer. Compartilhe seus planos com a contabilidade.']]},
-      {category:'Novos negócios',title:'Antes de abrir sua empresa, faça boas perguntas.',body:[['Entenda a atividade','Descreva o que a empresa vai oferecer, quem pretende atender e como será sua operação. Essas informações orientam as próximas escolhas.'],['Pense na estrutura','Considere sócios, equipe, localização e necessidades de funcionamento. Cada modelo de negócio traz particularidades que precisam ser avaliadas.'],['Converse antes de formalizar','Leve suas dúvidas e expectativas a um profissional. A escolha da estrutura e do enquadramento depende de uma análise individual, e não de uma receita pronta.']]}
+      {category:'Novos negócios',title:'Antes de abrir sua empresa, faça boas perguntas.',body:[['Entenda a atividade','Descreva o que a empresa vai oferecer, quem pretende atender e como será sua operação. Essas informações orientam as próximas escolhas.'],['Pense na estrutura','Considere sócios, equipe, localização e necessidades de funcionamento. Cada modelo de negócio traz particularidades que precisam ser avaliadas.'],['Converse antes de formalizar','Leve suas dúvidas e expectativas a um profissional. A escolha da estrutura e do enquadramento depende de uma análise individual, e não de uma receita pronta.']]},
+      {category:'Tributário & Compliance',title:'Compliance contábil e tributário: como ganhar previsibilidade',body:[['Conformidade como base estratégica','Manter obrigações acessórias e apurações em conformidade não é apenas cumprir prazos: é garantir que a empresa opere com segurança jurídica e sem surpresas no fluxo de caixa.'],['Análise contínua do cenário tributário','A legislação e a própria operação da empresa evoluem. Avaliar periodicamente o enquadramento e as operações fiscais evita distorções e identifica oportunidades legítimas de eficiência.'],['Informação confiável para decidir','Quando a base contábil e fiscal está íntegra, os relatórios refletem a realidade do negócio e dão segurança para planejar investimentos e expansões.']]},
+      {category:'Custos & Financeiro',title:'Gestão integrada de custos e financeiro na tomada de decisão',body:[['Além do faturamento bruto','Conhecer a fundo a formação de custos e despesas operacionais permite identificar onde a empresa gera margem e onde há espaço para otimização.'],['Conexão entre financeiro e contabilidade','Quando a movimentação financeira conversa diretamente com a escrituração contábil, o gestor ganha controle sobre o capital de giro e previsibilidade de caixa.'],['Suporte qualificado ao gestor','Com relatórios claros e acompanhamento próximo, cada decisão de preço, contratação ou investimento passa a ser apoiada por dados concretos.']]},
+      {category:'Estratégia',title:'Contabilidade consultiva: relatórios que orientam o crescimento',body:[['Tradução de números em clareza','Demonstrações contábeis como DRE e Balanço Patrimonial são ferramentas vivas de gestão quando traduzidas de forma objetiva para a rotina do empresário.'],['Acompanhamento de indicadores','Monitorar evolução de receitas, estrutura de custos, endividamento e liquidez ajuda a corrigir rotas rapidamente e sustentar o crescimento.'],['Proximidade em cada decisão','Unir técnica contábil e visão de negócio significa estar ao lado do cliente para avaliar cenários antes de cada passo importante.']]}
     ];
     function showArticle(data,trigger){$('#article-category').textContent=data.category;$('#article-title').textContent=data.title;const body=$('#article-body');body.replaceChildren();data.body.forEach(([title,text])=>{const section=document.createElement('section');if(title){const h=document.createElement('h3');h.textContent=title;section.append(h)}const p=document.createElement('p');p.textContent=text;section.append(p);body.append(section)});openDialog($('#article-dialog'),trigger)}
     $$('[data-article]').forEach(b=>b.addEventListener('click',()=>showArticle(articles[Number(b.dataset.article)],b)));
